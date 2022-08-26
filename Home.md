@@ -4,7 +4,6 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 ***
 
 # Contents
-- About the Dev
 - Installation
 - Panel Modifiers
   - Multiplier Ring
