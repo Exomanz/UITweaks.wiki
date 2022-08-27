@@ -62,10 +62,10 @@ The color of the energy bar is determined by taking the current energy value and
 In 1-Life or 4-Lives mode, the energy bar colors work as expected:
 
 ### 4-Lives
-Each Battery Segment is colored based on the anchors above using the values of 0, 0.33, 0.66, and 1 from left to right.
+Each Battery Segment is colored based on the anchors above using the values of `0`, `0.34`, `0.66`, and `1` from left to right.
 
 ### 1-Life
-The Energy Bar is colored using the Full Energy color UNLESS the Rainbow Option is enabled, in which case the Energy Bar will animate.
+The Energy Bar is colored using the Full Energy color _UNLESS_ the Rainbow option is enabled, in which case the Energy Bar will animate.
 
 ## Rainbow Animation [ True / False ]
 This option controls whether the energy bar should have a rainbow animation when the player is at full energy. This animation is always synchronized with the Multiplier Ring animation, as they run on the same clock.
