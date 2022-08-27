@@ -4,15 +4,15 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 ***
 
 # Contents
-- [Installation](wiki/Installation)
+- [Installation](Installation)
 - [Panel Modifiers](Panel-Modifiers)
   - Multiplier Ring
-  - FC Lines
+  - Full-Combo Lines
   - Energy Bar
   - Progress Bar
   - Multiplayer Position
   - Miscellaneous
-- Heck Implementation(Heck-Implementation)
+- [Heck Implementation](Heck-Implementation)
 
 ***
 
