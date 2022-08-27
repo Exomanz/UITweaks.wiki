@@ -6,7 +6,7 @@ This mod is uploaded to ModAssistant under the **UI Enhancements** category. Ope
 
 **NOTICE:** Due to ModAssistant's nature of mods needing approval, there may be a time delay between a version getting published here and it being approved on ModAssistant. For this reason, if you want the latest version of UITweaks at any given time, I would recommend following Method #2.
 
-## _Method 2: GitHub Direct_
+## _Method 2: GitHub Direct Download_
 On the GitHub repository, head to the [releases page](https://github.com/Exomanz/UITweaks/releases) and download the version of the mod that is compatible with your game version. Once downloaded, take `UITweaks.dll` and move it to the `Plugins` folder inside your Beat Saber installation directory.
 
 If you do not know how to get to this folder, right click on the game in your Steam Library and head to **Properties**. From there, go to **Local Files** and choose to **Browse Local Files**. This will take you to the installation directory.
