@@ -5,7 +5,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 
 # Contents
 - [Installation](Installation)
-- Panel Modifiers
+- [Panel Modifiers](Panel-Modifiers)
   - Multiplier Ring
   - FC Lines
   - Energy Bar
