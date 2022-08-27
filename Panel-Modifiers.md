@@ -37,6 +37,7 @@ This option is a bit clunky, and will enable a smooth transition from one multip
 This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
 
 [Jump to Top](#table-of-contents)
+
 ***
 
 # _Energy Bar_
@@ -72,18 +73,30 @@ This option controls whether the energy bar should have a rainbow animation when
 This animation is also active when playing with 1-Life Mode enabled.
 
 [Jump to Top](#table-of-contents)
+
+***
+
 # Full-Combo Lines
 
 
 [Jump to Top](#table-of-contents)
+
+***
+
 # Progress Bar
 
 
 [Jump to Top](#table-of-contents)
+
+***
+
 # Multiplayer Position
 
 
 [Jump to Top](#table-of-contents)
+
+***
+
 # Miscellaneous
 
 
