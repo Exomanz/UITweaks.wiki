@@ -14,7 +14,6 @@ UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels tha
 6. [Miscellaneous Tweaks](#miscellaneous)
 
 Click on one to jump to it's section!
-
 ***
 
 # _Multiplier Ring_
@@ -37,7 +36,6 @@ This option is a bit clunky, and will enable a smooth transition from one multip
 This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
 
 [Jump to Top](#table-of-contents)
-
 ***
 
 # _Energy Bar_
@@ -73,7 +71,6 @@ This option controls whether the energy bar should have a rainbow animation when
 This animation is also active when playing with 1-Life Mode enabled.
 
 [Jump to Top](#table-of-contents)
-
 ***
 
 # _Full-Combo Lines_
@@ -98,7 +95,6 @@ The Combo Panel Modifier only controls the lines that are present whenever the p
 
 
 [Jump to Top](#table-of-contents)
-
 ***
 
 # _Progress Bar_
@@ -110,15 +106,25 @@ The Progress Bar's Panel Modifier controls the color of the progress bar, but do
 5. Song Start / End Colors
 
 ## Component Colors (Background, Fill, Handle) [Color Setting]
+There are three different components that make up the Progress Bar as a whole: the background, the fill, and the handle.
 
+| Component | Description |
+| --- | --- |
+| Background | The (slightly transparent) background of the progress bar |
+| Fill | The bar that shows how far you are into a song |
+| Handle | The tick mark at the front of the progress bar |
+
+Each of these components can be colored individually.
 
 ## Fade Fill Type [True / False]
-
+This option determines whether the Panel Modifier should use a solid color for the Fill, or fade from one color to another as the song progresses.
 
 ## Song Start / End Colors [Color Setting]
+These settings are only applied if the previous setting is `true`.
+
+The Song Start and End colors are the two colors the Panel Modifier uses to color the Fill component as the song progresses, and the Panel Modifier will average out the two for a given time within the song.
 
 [Jump to Top](#table-of-contents)
-
 ***
 
 # _Multiplayer Position_
@@ -133,19 +139,20 @@ This Panel Modifier controls the color of the Position panel while in a multipla
 4. Static Panel Color
 
 ## Position Color (1st - 5th) [Color Setting]
-
+The Panel Modifier will color the entire panel with a given color depending on your position within the lobby. Each position has its own setting.
 
 ## Disable First Place Animation [True / False]
-
+This option determines whether the Panel Modifier should hide the animation (pulsating "1") whenever the player is in 1st Place.
 
 ## Static Color for Static Panel [True / False]
-
+The Panel Modifier can make the Static Panel ("/ x" where x is the lobby player count) use a static color instead of it being dynamic based off of your current position in the lobby.
 
 ## Static Panel Color [Color Setting]
+This setting is only active if the previous setting is `true`.
 
+This setting determines the color of the Static component of the Position Panel.
 
 [Jump to Top](#table-of-contents)
-
 ***
 
 # _Miscellaneous_
