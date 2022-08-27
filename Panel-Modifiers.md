@@ -25,13 +25,13 @@ The Multiplier Ring Panel Modifier controls the customization of the Multiplier 
 2. Rainbow Animation on 8x Multiplier
 3. Smooth Transition
 
-## Ring Color [ Color Setting ]
+## Ring Color [Color Setting]
 As the name suggests, this configuration option controls the color of the multiplier ring depending on your current multiplier.
 
-## Rainbow Animation [ True / False ]
+## Rainbow Animation [True / False]
 This option controls whether the multiplier ring should have a rainbow animation when the player is at an 8x (full) multiplier.
 
-## Smooth Transition [ True / False ]
+## Smooth Transition [True / False]
 This option is a bit clunky, and will enable a smooth transition from one multiplier's color to another. This effect is sometimes unnoticeable depending on the map and colors that are being used.
 
 This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
@@ -47,7 +47,7 @@ The Energy Bar Panel Modifier controls the color of the Energy Bar, but does not
 1. Energy Bar Color (Low, Middle, High)
 2. Rainbow Animation on Full Energy
 
-## Energy Bar Color [ Color Setting ]
+## Energy Bar Color [Color Setting]
 The Energy Bar's color is controlled by three child settings; one for Low Energy; one for Half Energy; and one for Full Energy.
 
 The color of the energy bar is determined by taking the current energy value and finding the average color between the anchor points:
@@ -67,7 +67,7 @@ Each Battery Segment is colored based on the anchors above using the values of `
 ### 1-Life
 The Energy Bar is colored using the Full Energy color _UNLESS_ the Rainbow option is enabled, in which case the Energy Bar will animate.
 
-## Rainbow Animation [ True / False ]
+## Rainbow Animation [True / False]
 This option controls whether the energy bar should have a rainbow animation when the player is at full energy. This animation is always synchronized with the Multiplier Ring animation, as they run on the same clock.
 
 This animation is also active when playing with 1-Life Mode enabled.
@@ -76,28 +76,71 @@ This animation is also active when playing with 1-Life Mode enabled.
 
 ***
 
-# Full-Combo Lines
+# _Full-Combo Lines_
+The Combo Panel Modifier only controls the lines that are present whenever the player is sustaining a full-combo, but does not effect the Combo text or number.
+
+## Options
+1. Top / Bottom Line Color (Solid)
+2. Gradient
+3. Top / Bottom Line Color (Left / Right)
+4. Mirror Top Line
+
+## Top / Bottom Line Colors (Solid) [Color Setting] 
+
+
+## Gradient [True / False]
+
+
+## Top / Bottom Line Colors (Left/Right with Gradient) [Color Setting]
+
+
+## Mirror Top Line [True / False]
 
 
 [Jump to Top](#table-of-contents)
 
 ***
 
-# Progress Bar
+# _Progress Bar_
+The Progress Bar's Panel Modifier controls the color of the progress bar, but does not effect the text elements.
 
+## Options
+1. Progress Bar Color
+2. Background Color
+3. Handle Color
+4. Fade Fill Type
+5. Song Start / End Colors
+
+## Progress Bar [Color Setting]
+
+
+## Background Color [Color Setting]
+
+
+## Handle Color [Color Setting]
+
+
+## Fade Fill Type [True / False]
+
+
+## Song Start / End Colors [Color Setting]
 
 [Jump to Top](#table-of-contents)
 
 ***
 
-# Multiplayer Position
+# _Multiplayer Position_
+**CURRENTLY BROKEN AS OF SIRAUTIL V3. WILL BE FIXED EVENTUALLY**
+This Panel Modifier controls the color of the Position panel while in a multiplayer game.
 
+## Options
+1. 
 
 [Jump to Top](#table-of-contents)
 
 ***
 
-# Miscellaneous
+# _Miscellaneous_
 
 
 [Jump to Top](#table-of-contents)
