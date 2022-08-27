@@ -17,4 +17,4 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 ***
 
 # What is UITweaks?
-UITweaks is a customization mod whose aim is to bring more color to your in-game HUD.
+UITweaks is a customization mod whose aim is to bring more color to your in-game HUD. Featuring a highly extensive configuration system, you can make the HUD what you want it to be.
