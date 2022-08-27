@@ -122,17 +122,47 @@ The Progress Bar's Panel Modifier controls the color of the progress bar, but do
 ***
 
 # _Multiplayer Position_
-**CURRENTLY BROKEN AS OF SIRAUTIL V3. WILL BE FIXED EVENTUALLY**
+**CURRENTLY BROKEN AS OF SIRAUTIL V3, BUT WILL BE FIXED EVENTUALLY.**
+
 This Panel Modifier controls the color of the Position panel while in a multiplayer game.
 
 ## Options
-1. 
+1. Position Place Color
+2. Disable First Place Animation
+3. Static Color for Static Panel
+4. Static Panel Color
+
+## Position Color (1st - 5th) [Color Setting]
+
+
+## Disable First Place Animation [True / False]
+
+
+## Static Color for Static Panel [True / False]
+
+
+## Static Panel Color [Color Setting]
+
 
 [Jump to Top](#table-of-contents)
 
 ***
 
 # _Miscellaneous_
+The Miscellaneous Panel Modifier is always present and provides minor tweaks to some UI elements.
 
+## Options
+1. Italicize Combo, Score, or Rank Panels
+
+## Restore Italics [True / False]
+Over the years and various UI updates, Beat Games alternated between straight and italicized HUD elements. Some players, such as myself, preferred the look of the italic HUD elements, so I brought them back.
+
+There are 3 HUD Elements with toggle-able italics settings: Combo Panel, Score Panel, and Rank Panel.
+
+| Panel | Description |
+| --- | --- |
+| Combo | Italicizes the Texts on the Combo Panel |
+| Score | Italicizes the Numbers on the Score Panel |
+| Rank | Italicizes the Rank Letter and Percentage on the Score Panel |
 
 [Jump to Top](#table-of-contents)
