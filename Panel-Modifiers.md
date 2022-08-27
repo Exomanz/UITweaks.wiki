@@ -17,13 +17,13 @@ Click on one to jump to it's section!
 
 ***
 
-# Multiplier Ring
+# _Multiplier Ring_
 The Multiplier Ring Panel Modifier controls the customization of the Multiplier Ring, but does not effect the text itself. 
 
 This Panel Modifier has a number of different parameters that can all be configured to your liking:
-1. [Ring Color (1x, 2x, 4x, 8x)](#ring-color)
-2. [Rainbow Animation on 8x Multiplier](#rainbow-animation)
-3. [Smooth Transition](#smooth-transition)
+1. Ring Color (1x, 2x, 4x, 8x)
+2. Rainbow Animation on 8x Multiplier
+3. Smooth Transition
 
 ## Ring Color [ Color Setting ]
 As the name suggests, this configuration option controls the color of the multiplier ring depending on your current multiplier.
