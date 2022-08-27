@@ -10,4 +10,23 @@ UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels tha
 5. Position Panel
 6. Miscellaneous Tweaks
 
-Click on each one to learn more about it.
+Click on one to jump to it's section!
+
+***
+
+# Multiplier Ring
+
+
+# Energy Bar
+
+
+# Full-Combo Lines
+
+
+# Progress Bar
+
+
+# Position Panel
+
+
+# Miscellaneous
