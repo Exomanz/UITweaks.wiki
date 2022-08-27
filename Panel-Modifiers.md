@@ -37,6 +37,8 @@ This option is a bit clunky, and will enable a smooth transition from one multip
 This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
 
 [Jump to Top](#table-of-contents)
+***
+
 # _Energy Bar_
 The Energy Bar Panel Modifier controls the color of the Energy Bar, but does not control the color of the No and Full Energy images that are on either side of the bar.
 
