@@ -17,7 +17,7 @@ Click on one to jump to it's section!
 ***
 
 # _Multiplier Ring_
-The Multiplier Ring Panel Modifier controls the customization of the Multiplier Ring, but does not effect the text itself. 
+This Panel Modifier controls the customization of the Multiplier Ring, but does not effect the text itself. 
 
 ## Options
 1. Ring Color (1x, 2x, 4x, 8x)
@@ -48,7 +48,7 @@ The Energy Bar Panel Modifier controls the color of the Energy Bar, but does not
 ## Energy Bar Color [Color Setting]
 The Energy Bar's color is controlled by three child settings; one for Low Energy; one for Half Energy; and one for Full Energy.
 
-The color of the energy bar is determined by taking the current energy value and finding the average color between the anchor points:
+The color of the energy bar is determined by taking the current energy value and finding the average color between the anchor points (settings):
 | Energy Value | Anchor Points |
 | --- | --- |
 | 0 | Low |
@@ -60,10 +60,10 @@ The color of the energy bar is determined by taking the current energy value and
 In 1-Life or 4-Lives mode, the energy bar colors work as expected:
 
 ### 4-Lives
-Each Battery Segment is colored based on the anchors above using the values of `0`, `0.34`, `0.66`, and `1` from left to right.
+Each Battery Segment is colored based on the anchors above using the values of `0`, `0.34`, `0.66`, and `1` from left (no energy) to right (full energy).
 
 ### 1-Life
-The Energy Bar is colored using the Full Energy color _UNLESS_ the Rainbow option is enabled, in which case the Energy Bar will animate.
+The Energy Bar is colored using the Full Energy color. If the Rainbow Animation option is enabled, the Energy Bar will animate.
 
 ## Rainbow Animation [True / False]
 This option controls whether the energy bar should have a rainbow animation when the player is at full energy. This animation is always synchronized with the Multiplier Ring animation, as they run on the same clock.
