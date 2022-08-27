@@ -105,19 +105,11 @@ The Combo Panel Modifier only controls the lines that are present whenever the p
 The Progress Bar's Panel Modifier controls the color of the progress bar, but does not effect the text elements.
 
 ## Options
-1. Progress Bar Color
-2. Background Color
-3. Handle Color
+1. Component Colors
 4. Fade Fill Type
 5. Song Start / End Colors
 
-## Progress Bar [Color Setting]
-
-
-## Background Color [Color Setting]
-
-
-## Handle Color [Color Setting]
+## Component Colors (Background, Fill, Handle) [Color Setting]
 
 
 ## Fade Fill Type [True / False]
