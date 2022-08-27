@@ -83,7 +83,7 @@ The Combo Panel Modifier only controls the lines that are present whenever the p
 4. Mirror Top Line
 
 ## Top / Bottom Line Colors (Solid) [Color Setting] 
-The Panel Modifier will use these two colors to color the Full-Combo lines--the top and bottom lines are separated and can be configured separately.
+The Panel Modifier will use these two colors to color the Full-Combo lines--the top and bottom lines are independent and can be configured separately.
 
 ## Gradient [True / False]
 This setting unlocks extensive customization of the Full-Combo lines by allowing each line to have a gradient, both of which can be independent from each other.
@@ -105,8 +105,8 @@ The Progress Bar's Panel Modifier controls the color of the progress bar, but do
 
 ## Options
 1. Component Colors
-4. Fade Fill Type
-5. Song Start / End Colors
+2. Fade Fill Type
+3. Song Start / End Colors
 
 ## Component Colors (Background, Fill, Handle) [Color Setting]
 There are three different components that make up the Progress Bar as a whole: the background, the fill, and the handle.
