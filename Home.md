@@ -4,7 +4,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 ***
 
 # Contents
-- Installation[#installation]
+- [Installation](Installation)
 - Panel Modifiers
   - Multiplier Ring
   - FC Lines
