@@ -1,6 +1,6 @@
 In UITweaks, each module is referenced as a Panel Modifier since Beat Saber's HUD consists of multiple different panels that come together to form the HUD we all know and love. For example, there is a panel that controls the Multiplier, one that controls the Energy Bar, and so on and so forth. 
 
-Every Panel Modifier has an `Enabled` option that can be toggled, so they will not be covered in each Panel Modifier's breakdown.
+Every Panel Modifier has an `enabled` option that can be toggled, so they will not be covered in each Panel Modifier's breakdown.
 
 ***
 
@@ -31,7 +31,7 @@ As the name suggests, this configuration option controls the color of the multip
 This option controls whether the multiplier ring should have a rainbow animation when the player is at an 8x (full) multiplier.
 
 ## Smooth Transition [True / False]
-This option is a bit clunky, and will enable a smooth transition from one multiplier's color to another. This effect is sometimes unnoticeable depending on the map and colors that are being used.
+This option will enable a smooth transition from one multiplier's color to another; but sometimes, this effect is unnoticeable depending on the map and colors that are being used.
 
 This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
 
@@ -83,16 +83,19 @@ The Combo Panel Modifier only controls the lines that are present whenever the p
 4. Mirror Top Line
 
 ## Top / Bottom Line Colors (Solid) [Color Setting] 
-
+The Panel Modifier will use these two colors to color the Full-Combo lines--the top and bottom lines are separated and can be configured separately.
 
 ## Gradient [True / False]
+This setting unlocks extensive customization of the Full-Combo lines by allowing each line to have a gradient, both of which can be independent from each other.
 
+Every setting from this point on will only be active if this setting is `true`.
 
 ## Top / Bottom Line Colors (Left/Right with Gradient) [Color Setting]
-
+This setting group controls the gradient points that are used for each line. By default, the top and bottom line gradients are independent and can be configured separately, but this can be changed by setting "Mirror Top Line" to `true`. See the option for an explanation.
 
 ## Mirror Top Line [True / False]
-
+This option will cause both lines' gradients to be the same, except the bottom line's gradient will be reflected horizontally from the top line.
+Enabling this option will result in easy parity for both lines.
 
 [Jump to Top](#table-of-contents)
 ***
