@@ -7,7 +7,7 @@ UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels tha
 2. Energy Bar
 3. Full-Combo Lines
 4. Progress Bar
-5. Position Panel
+5. Multiplayer Position
 6. Miscellaneous Tweaks
 
 Click on one to jump to it's section!
