@@ -43,13 +43,20 @@ The smooth transition will not smoothly transition into the Rainbow animation if
 # Energy Bar
 
 
+[Jump to Top](#table-of-contents)
 # Full-Combo Lines
 
 
+[Jump to Top](#table-of-contents)
 # Progress Bar
 
 
+[Jump to Top](#table-of-contents)
 # Multiplayer Position
 
 
+[Jump to Top](#table-of-contents)
 # Miscellaneous
+
+
+[Jump to Top](#table-of-contents)
