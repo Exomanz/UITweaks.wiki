@@ -3,7 +3,7 @@ In UITweaks, each module is referenced as a Panel Modifier since Beat Saber's HU
 ***
 
 UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels that can be present:
-1. Multiplier Ring
+1. [Multiplier Ring](#multiplier-ring)
 2. Energy Bar
 3. Full-Combo Lines
 4. Progress Bar
