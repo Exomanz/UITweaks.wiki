@@ -4,7 +4,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 ***
 
 # Contents
-- [Installation](Installation)
+- [Installation](wiki/Installation)
 - [Panel Modifiers](Panel-Modifiers)
   - Multiplier Ring
   - FC Lines
@@ -12,7 +12,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
   - Progress Bar
   - Multiplayer Position
   - Miscellaneous
-- Heck Implementation
+- Heck Implementation(Heck-Implementation)
 
 ***
 
