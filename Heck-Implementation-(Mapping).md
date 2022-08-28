@@ -5,12 +5,12 @@ An example of a mod that takes advantage of this feature would be the newly-rele
 ***
 
 # Table of Contents
-1. [Currently Available Settings](#currently-available-settablesettings)
+1. [Currently Available Settings](#currently-available-settings)
 2. [Implementation](#implementation)
 
 ***
 
-# _Currently Available `SettableSettings`_
+# _Currently Available Settings_
 
 [Jump to Top](#table-of-contents)
 ***
