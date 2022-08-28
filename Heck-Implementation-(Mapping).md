@@ -16,3 +16,5 @@ An example of a mod that takes advantage of this feature would be the newly-rele
 ***
 
 # _Implementation_
+
+[Jump to Top](#table-of-contents)
