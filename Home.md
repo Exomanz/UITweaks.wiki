@@ -12,7 +12,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
   - Progress Bar
   - Multiplayer Position
   - Miscellaneous
-- [Heck Implementation](Heck-Implementation)
+- [Heck Integration](Heck-Integration)
 
 ***
 
