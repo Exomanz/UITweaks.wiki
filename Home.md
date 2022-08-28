@@ -3,7 +3,7 @@ With how big the mod is becoming, I figured it would only be appropriate to intr
 
 ***
 
-# Contents
+# Table of Contents
 - [Installation](Installation)
 - [Panel Modifiers](Panel-Modifiers)
   - Multiplier Ring
