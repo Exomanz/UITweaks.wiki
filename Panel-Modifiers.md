@@ -1,6 +1,6 @@
-In UITweaks, each module is referenced as a Panel Modifier since Beat Saber's HUD consists of multiple different panels that come together to form the HUD we all know and love. For example, there is a panel that controls the Multiplier, one that controls the Energy Bar, and so on and so forth. 
+In UITweaks, each module is referenced to as a Panel Modifier since Beat Saber's HUD consists of multiple different panels that come together to form the HUD we all know and love. For example, there is a panel that controls the Multiplier, one that controls the Energy Bar, and so on and so forth. 
 
-Every Panel Modifier has an `enabled` option that can be toggled, so they will not be covered in each Panel Modifier's breakdown.
+Every Panel Modifier has an `enabled` option, so it will not be covered in each Panel Modifier's breakdown.
 
 ***
 
