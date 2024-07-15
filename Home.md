@@ -13,5 +13,5 @@ This wiki will serve as the one-stop-shop for all of the questions you may have 
   - Progress Bar
   - Multiplayer Position
   - Extras
-- [Heck Integration For Mappers](IV.-Heck-Integration)
-- [Mod Settings Overview](V.-Mod-Settings.md)
+- [Heck Integration For Mappers](IV.-Heck-Integration-(Mapping))
+- [Mod Settings Overview](V(a).-Mod-Settings.md)
