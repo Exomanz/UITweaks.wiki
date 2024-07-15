@@ -1,5 +1,5 @@
 # Welcome to the UITweaks Wiki!
-> <img src="Resources/repo-banner.jpg" alt="UITweaks Repository Banner" width="50%"> 
+> <img src="../../Resources/repo-banner.jpg" alt="UITweaks Repository Banner" width="50%"> 
 
 This wiki will serve as the one-stop-shop for all of the questions you may have about the functionality of this mod, including defining the settings that are available and the public APIs that mappers can use in their charts.
 
