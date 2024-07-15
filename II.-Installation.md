@@ -1,4 +1,3 @@
-# Installing UITweaks
 There are multiple methods to installing UITweaks. Choose the method that best suits your wants and needs.
 
 ## Method 1 : ModAssistant [Stable / Tested Builds]

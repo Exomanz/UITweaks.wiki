@@ -1,4 +1,3 @@
-# Heck Suite Integration (Mapping)
 As of UITweaks v3.0.9, `SettableSetting` wrappers were publicly exposed within the UITweaks namespace, which allow mappers to modify the mod's configuration prior to starting a level.
 
 An example of a map that takes advantage of this feature would be the map [Heliov](https://beatsaver.com/maps/27ade) by Swifter and Mawntee. (In fact, it was this map that provoked me to add these wrappers into the mod! Thanks Mawntee!)

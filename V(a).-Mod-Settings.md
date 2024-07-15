@@ -1,4 +1,3 @@
-# Mod Settings and Explanations
 In UITweaks, the module which controls the colors and modifications of a panel is referred to as a `PanelDecorator`. There are `PanelDecorators` which color the multiplier ring, energy bar, and so on. As of UITweaks v4, there are a maximum of 6 `PanelDecorators` active at any given time:
 - [`ScoreMultiplierPanelDecorator`](PanelDecorator-Settings/Multiplier-Decorator.md) - Controls the decoration of the **Multiplier Ring**.
 - [`EnergyBarPanelDecorator`](PanelDecorator-Settings/Energy-Bar-Decorator.md) - Controls the decoration of the **Energy Bar**.

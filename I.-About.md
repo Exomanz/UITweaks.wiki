@@ -1,4 +1,3 @@
-# What is UITweaks?
 UITweaks is a HUD customization mod for Beat Saber that aims to incorporate some more color. This mod comes with an incredibly extensive configuration system that allows you to adjust nearly every aspect of every feature.
 
 Introduced in early 2021, this mod has slowly grown to accomodate more features and integrate more natively into the Beat Saber codebase. This mod was built with performance and functionality in mind after having gone through numerous rewrites and optimizations. 
