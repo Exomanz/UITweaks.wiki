@@ -1,0 +1,24 @@
+# `MultiplayerPositionPanelDecorator` Settings
+
+- `bool` Enabled (true)
+  - Controls the active state of the `PanelDecorator`
+- `bool` HideFirstPlaceAnimation (false)
+  - Controls whether to hide the animation that plays when you are in first place in a multiplayer game.
+- `bool` RainbowOnFirstPlace (false)
+  - Controls whether to apply a rainbow effect to the panel when you are in first place.
+- `bool` UseStaticColorForStaticPanel (false)
+  - Colors the player count panel with a single color instead of it being dynamic with the current player position.
+- `Color` StaticPanelColor (white)
+  - The Color to use on the player count panel. 
+  - This setting is ignored if `UseStaticColorForStaticPanel` is `false`.
+- `Color` First (cyan)
+  - The Color to apply to the panel when in first place.
+  - This settings is ignored if `RainbowOnFirstPlace` is `true`.
+- `Color` Second (green)
+  - The Color to apply to the panel when in second place.
+- `Color` Third (yellow)
+  - The Color to apply to the panel when in third place.
+- `Color` Fourth (orange)
+  - The Color to apply to the panel when in fourth place.
+- `Color` Fifth (red)
+  - The Color to apply to the panel when in fifth place.
