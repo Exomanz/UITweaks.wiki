@@ -1,4 +1,5 @@
 # `ExtraPanelDecorator` Settings
+The ExtraPanelDecorator doesn't focus on one specific panel to modify, and instead contains a set of smaller tweaks that don't necessitate their own `PanelDecorator`.
 
 - `bool` Enabled (true)
   - Controls the active state of the `PanelDecorator`.
