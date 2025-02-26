@@ -7,4 +7,3 @@ Welcome to the UITweaks wiki! This place will serve as the one-stop-shop for all
 - [Installation](II.-Installation)
 - [Panel Modifiers](III.-Panel-Decorators)
 - [Heck Integration For Mappers](IV.-Heck-Integration-(Mapping))
-- [Mod Settings Overview](V(a).-Mod-Settings)
