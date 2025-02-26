@@ -1,51 +1,48 @@
 In UITweaks, each module is referenced to as a Panel Modifier since Beat Saber's HUD consists of multiple different panels that come together to form the HUD we all know and love. For example, there is a panel that controls the Multiplier, one that controls the Energy Bar, and so on and so forth. 
 
-Every Panel Modifier has an `enabled` option, so it will not be covered in each Panel Modifier's breakdown.
+Every Panel Modifier has an `Enabled` option, and as such it will not be covered in each Panel Modifier's breakdown.
 
-***
 
 # Table of Contents
-UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels that can be present:
+UITweaks has a total of 6 unique Panel Modifiers for the (up to) five panels that can be present. Click on one to jump to its section:
 1. [Multiplier Ring](#multiplier-ring)
 2. [Energy Bar](#energy-bar)
-3. [Full-Combo Lines](#full-combo-lines)
+3. [FC Lines](#full-combo-lines)
 4. [Progress Bar](#progress-bar)
 5. [Multiplayer Position](#multiplayer-position)
-6. [Miscellaneous Tweaks](#miscellaneous)
+6. [Miscellaneous](#miscellaneous)
 
-Click on one to jump to it's section!
-***
 
-# _Multiplier Ring_
+# **Multiplier Ring**
 This Panel Modifier controls the customization of the Multiplier Ring, but does not effect the text itself. 
 
-## Options
-1. Ring Color (1x, 2x, 4x, 8x)
-2. Rainbow Animation on 8x Multiplier
-3. Smooth Transition
+| Setting | Value Type |
+| --- | --- |
+| Ring Color (1x, 2x, 4x, 8x) | Color |
+| Rainbow Animation on 8x Multiplier | True/False |
+| Smooth Transition | True/False |
 
-## Ring Color [Color Setting]
+## Ring Color
 As the name suggests, this configuration option controls the color of the multiplier ring depending on your current multiplier.
 
-## Rainbow Animation [True / False]
-This option controls whether the multiplier ring should have a rainbow animation when the player is at an 8x (full) multiplier.
+## Rainbow Animation
+If enabled, this option controls whether the multiplier ring should have a rainbow animation when the player is at an 8x (full) multiplier.
 
-## Smooth Transition [True / False]
-This option will enable a smooth transition from one multiplier's color to another; but sometimes, this effect is unnoticeable depending on the map and colors that are being used.
+## Smooth Transition
+If enabled, this option will enable a smooth transition from one multiplier stage's color to another. This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
 
-This setting **will not** smoothly transition into the Rainbow animation if it is enabled, but instead will always transition into the configured 8x color.
+_[Jump to Top](#table-of-contents)_
 
-[Jump to Top](#table-of-contents)
-***
 
-# _Energy Bar_
+# **Energy Bar**
 The Energy Bar Panel Modifier controls the color of the Energy Bar, but does not control the color of the No and Full Energy images that are on either side of the bar.
 
-## Options
-1. Energy Bar Color (Low, Middle, High)
-2. Rainbow Animation on Full Energy
+| Setting | Value Type |
+| --- | --- |
+| Energy Bar Colors (Low, Middle, High) | Color |
+| Rainbow Animation on Full Energy | True/False |
 
-## Energy Bar Color [Color Setting]
+## Energy Bar Colors
 The Energy Bar's color is controlled by three child settings; one for Low Energy; one for Half Energy; and one for Full Energy.
 
 The color of the energy bar is determined by taking the current energy value and finding the average color between the anchor points (settings):
@@ -57,61 +54,60 @@ The color of the energy bar is determined by taking the current energy value and
 | 0.51 - 0.99 | Half, Full |
 | 1 | Full |
 
-In 1-Life or 4-Lives mode, the energy bar colors work as expected:
+> **4-Lives**
 
-### 4-Lives
-Each Battery Segment is colored based on the anchors above using the values of `0`, `0.34`, `0.66`, and `1` from left (no energy) to right (full energy).
+Each battery bar segment is colored according to the colors defined in the energy bar, with the corresponding anchor points, in order from left to right: **0%, 25%, 75%, 100%.**
 
-### 1-Life
+> **1-Life**
+
 The Energy Bar is colored using the Full Energy color. If the Rainbow Animation option is enabled, the Energy Bar will animate.
 
-## Rainbow Animation [True / False]
-This option controls whether the energy bar should have a rainbow animation when the player is at full energy. This animation is always synchronized with the Multiplier Ring animation, as they run on the same clock.
+## Rainbow Animation
+If enabled, this option controls whether the energy bar should have a rainbow animation when the player is at full energy. This animation is also active when playing with 1-Life Mode enabled.
 
-This animation is also active when playing with 1-Life Mode enabled.
+_[Jump to Top](#table-of-contents)_
 
-[Jump to Top](#table-of-contents)
-***
 
-# _Full-Combo Lines_
-The Combo Panel Modifier only controls the lines that are present whenever the player is sustaining a full-combo, but does not effect the Combo text or number.
+# **FC Lines**
+The Combo Panel Modifier only controls the lines that are present whenever the player has a full-combo, but does not effect the Combo text or number itself.
 
-## Options
-1. Top / Bottom Line Color (Solid)
-2. Gradient
-3. Top / Bottom Line Color (Left / Right)
-4. Mirror Top Line
+| Setting | Value Type |
+| --- | --- |
+| Top / Bottom Line Colors (Solid) | Color |
+| Gradient Lines | True/False |
+| Top / Bottom Line Colors (Left/Right) | Color |
+| Mirror Top Line | True/False |
 
-## Top / Bottom Line Colors (Solid) [Color Setting] 
-The Panel Modifier will use these two colors to color the Full-Combo lines--the top and bottom lines are independent and can be configured separately.
+## Top / Bottom Line Colors (Solid)
+The Panel Modifier will use these two colors to color the Full-Combo lines. The top and bottom lines are independent and can be configured separately.
 
-## Gradient [True / False]
+## Gradient Lines
 This setting unlocks extensive customization of the Full-Combo lines by allowing each line to have a gradient, both of which can be independent from each other.
 
-Every setting from this point on will only be active if this setting is `true`.
+**Every setting from this point on will only be active if this specific setting is enabled!**
 
-## Top / Bottom Line Colors (Left/Right with Gradient) [Color Setting]
-This setting group controls the gradient points that are used for each line. By default, the top and bottom line gradients are independent and can be configured separately, but this can be changed by setting "Mirror Top Line" to `true`. See the option for an explanation.
+## Top / Bottom Line Colors (Left/Right with Gradient) 
+This setting group controls the gradient points that are used for each line. By default, the top and bottom line gradients are independent and can be configured separately, but this can be changed by enabling "Mirror Top Line".
 
 ## Mirror Top Line [True / False]
-This option will cause both lines' gradients to be the same, except the bottom line's gradient will be reflected horizontally from the top line.
-Enabling this option will result in easy parity for both lines.
+This option will cause both lines' gradients to be the same, except the bottom line's gradient will be reflected horizontally from the top line. Enabling this option will result in easy parity for both lines.
 
-[Jump to Top](#table-of-contents)
-***
+_[Jump to Top](#table-of-contents)_
 
-# _Progress Bar_
+
+# **Progress Bar**
 The Progress Bar's Panel Modifier controls the color of the progress bar, but does not effect the text elements.
 
-## Options
-1. Component Colors
-2. Fade Fill Type
-3. Song Start / End Colors
+| Setting | Value Type |
+| --- | --- |
+| Component Colors (Group) | Color |
+| Display Type | UITweaks.DisplayType | 
+| Song Start / End Colors | Color |
 
-## Component Colors (Background, Fill, Handle) [Color Setting]
+## Component Colors (Background, Fill, Handle)
 There are three different components that make up the Progress Bar as a whole: the background, the fill, and the handle.
 
-| Component | Description |
+| Panel Component | Description |
 | --- | --- |
 | Background | The (slightly transparent) background of the progress bar |
 | Fill | The bar that shows how far you are into a song |
@@ -119,55 +115,59 @@ There are three different components that make up the Progress Bar as a whole: t
 
 Each of these components can be colored individually.
 
-## Fade Fill Type [True / False]
-This option determines whether the Panel Modifier should use a solid color for the Fill, or fade from one color to another as the song progresses.
+## Display Type (Fixed or Fade)
+Changes the rendering mode of the progress panel:
+- Fixed : All components keep their colors as the song progresses.
+- Fade : The "Fill" component of the progress bar will fade between two colors as the song progresses.
 
-## Song Start / End Colors [Color Setting]
-These settings are only applied if the previous setting is `true`.
+## Song Start / End Colors
+**These settings are only applied if the previous setting is enabled!**
 
 The Song Start and End colors are the two colors the Panel Modifier uses to color the Fill component as the song progresses, and the Panel Modifier will average out the two for a given time within the song.
 
-[Jump to Top](#table-of-contents)
-***
+_[Jump to Top](#table-of-contents)_
 
-# _Multiplayer Position_
-**CURRENTLY BROKEN AS OF SIRAUTIL V3, BUT WILL BE FIXED EVENTUALLY.**
 
+# **Multiplayer Position**
 This Panel Modifier controls the color of the Position panel while in a multiplayer game.
 
-## Options
-1. Position Place Color
-2. Disable First Place Animation
-3. Static Color for Static Panel
-4. Static Panel Color
+| Setting | Value Type |
+| --- | --- |
+| Position Place Colors | Color |
+| Disable First Place Animation | True/False |
+| Static Color for Static Panel | True/False |
+| Static Panel Color | True/False |
 
-## Position Color (1st - 5th) [Color Setting]
+## Position Color (1st - 5th)
 The Panel Modifier will color the entire panel with a given color depending on your position within the lobby. Each position has its own setting.
 
-## Disable First Place Animation [True / False]
+## Disable First Place Animation
 This option determines whether the Panel Modifier should hide the animation (pulsating "1") whenever the player is in 1st Place.
 
-## Static Color for Static Panel [True / False]
+## Static Color for Static Panel
 The Panel Modifier can make the Static Panel ("/ x" where x is the lobby player count) use a static color instead of it being dynamic based off of your current position in the lobby.
 
-## Static Panel Color [Color Setting]
-This setting is only active if the previous setting is `true`.
+## Static Panel Color
+**This setting is only active if the previous setting is enabled!**
 
-This setting determines the color of the Static component of the Position Panel.
+This setting determines the color of the static component of the Position Panel.
 
-[Jump to Top](#table-of-contents)
-***
+_[Jump to Top](#table-of-contents)_
 
-# _Miscellaneous_
+
+# **Miscellaneous**
 The Miscellaneous Panel Modifier is always present and provides minor tweaks to some UI elements.
 
-## Options
-1. Italicize Combo, Score, or Rank Panels
+| Setting | Value Type |
+| --- | --- |
+| Italicize Combo, Score, or Rank Panels | True/False |
+| Rainbow Speed | Number |
+| Color Rank Letters | True/False |
+| Rank Colors | Color |
+| Rainbow on SS Rank | True/False |
 
-## Restore Italics [True / False]
-Over the years and various UI updates, Beat Games alternated between straight and italicized HUD elements. Some players, such as myself, preferred the look of the italic HUD elements, so I brought them back.
-
-There are 3 HUD Elements with toggle-able italics settings: Combo Panel, Score Panel, and Rank Panel.
+## Restore Italics
+Restores italics on certain HUD elements. There are 3 HUD elements with toggle-able italics settings.
 
 | Panel | Description |
 | --- | --- |
@@ -175,4 +175,26 @@ There are 3 HUD Elements with toggle-able italics settings: Combo Panel, Score P
 | Score | Italicizes the Numbers on the Score Panel |
 | Rank | Italicizes the Rank Letter and Percentage on the Score Panel |
 
-[Jump to Top](#table-of-contents)
+## Rainbow Speed [Range: 0.1, 1]
+Controls how fast or slowly the rainbow animation plays on a global level.
+
+## Allow Rank Coloring
+Allows you to color the rank letters on the rank panel, similarly to how Counters+ does so. This part of the mod automatically disables itself if Counters+ is installed.
+
+## Rainbow on SS Rank
+Enables a rainbow animation on SS rank.
+
+## Rank Colors
+Allows you to choose unique colors for every possible rank (SS, S, etc.)
+
+| Rank Letter | Rank Percent |
+| --- | --- |
+| SS | 100% - 90% |
+| S | 89.9% - 80% |
+| A | 79.9% - 65% |
+| B | 64.9% - 50% |
+| C | 49.9% - 35% |
+| D | 34.9% - 20% |
+| E | 19.9% - 0% |
+
+_[Jump to Top](#table-of-contents)_

@@ -1,7 +1,6 @@
-# Welcome to the UITweaks Wiki!
-> <img src="https://github.com/Exomanz/UITweaks/blob/v4/Resources/repo-banner.jpg" alt="UITweaks Repository Banner" width="50%"/>
+<img src="https://www.github.com/Exomanz/UITweaks/tree/master/Resources/repo-banner.jpg?raw=true" alt="UITweaks Repository Banner" width="50%"/>
 
-This wiki will serve as the one-stop-shop for all of the questions you may have about the functionality of this mod, including defining the settings that are available and the public APIs that mappers can use in their charts.
+Welcome to the UITweaks wiki! This place will serve as the one-stop-shop for all of the questions you may have about the functionality of this mod, including defining the settings that are available and the public APIs that mappers can use in their charts.
 
 # Table of Contents
 - [About](I.-About)

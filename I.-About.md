@@ -3,10 +3,10 @@ UITweaks is a HUD customization mod for Beat Saber that aims to incorporate some
 Introduced in early 2021, this mod has slowly grown to accomodate more features and integrate more natively into the Beat Saber codebase. This mod was built with performance and functionality in mind after having gone through numerous rewrites and optimizations. 
 
 ## Standard Gameplay
-> <img src="https://github.com/Exomanz/UITweaks/blob/v4/Resources/standard.jpg" alt="An image depicting the mod's functionality within a standard Beat Saber gameplay session" width="1000px">
+> <img src="https://github.com/Exomanz/UITweaks/tree/master/Resources/standard.jpg?raw=true" alt="An image depicting the mod's functionality within a standard Beat Saber gameplay session" width="50%">
 
 ## Online Gameplay
-> <img src="https://github.com/Exomanz/UITweaks/blob/v4/Resources/online.jpg" alt="An image depicting the mod's functionality within a multiplayer Beat Saber gameplay session" width="1000px">
+> <img src="https://github.com/Exomanz/UITweaks/tree/master/Resources/online.jpg?raw=true" alt="An image depicting the mod's functionality within a multiplayer Beat Saber gameplay session" width="50%">
 
 ***
 
