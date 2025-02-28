@@ -121,7 +121,7 @@ Changes the rendering mode of the progress panel:
 - Fade : The "Fill" component of the progress bar will fade between two colors as the song progresses.
 
 ## Song Start / End Colors
-**These settings are only applied if the previous setting is enabled!**
+**These settings are only applied if the Display Type is set to Fade!**
 
 The Song Start and End colors are the two colors the Panel Modifier uses to color the Fill component as the song progresses, and the Panel Modifier will average out the two for a given time within the song.
 
